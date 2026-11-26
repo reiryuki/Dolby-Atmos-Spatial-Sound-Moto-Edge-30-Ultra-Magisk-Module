@@ -39,6 +39,17 @@
 
 ## Download Links and Changelog
 
+v4.6 Original UI https://github.com/reiryuki/Dolby-Atmos-Spatial-Sound-Moto-Edge-30-Ultra-Magisk-Module
+
+v4.6 Lunaris UI https://github.com/reiryuki/Dolby-Atmos-Spatial-Sound-Moto-Edge-30-Ultra-Magisk-Module
+
+- Fix sepolicy denials in Android 17
+- LunarisDolby.apk:
+  - Fix auto profile switch cannot be turned off
+  - Fix master switch bug
+  - Each profile has their separate GEQ save
+  - Shows connected device
+
 v4.5 Original UI https://move2link.co/ba03c12
 
 v4.5 Lunaris UI https://move2link.co/48d0c02
@@ -95,12 +106,6 @@ v3.8
 v3.7
 - Update Spatial Sound libraries from https://dumps.tadiphone.dev/dumps/motorola/cancunf user-15-V1TD35H.83-20-5-c7172e-release-keys
 - Dolby Atmos: Fix wrong manifest.xml location patch target in latest Magisk version
-
-v3.6
-- Dolby Atmos: Remove useless c2 codec service
-- Tidy up aml.sh
-- Exclude \*audio\*effects\*haptic\*.xml
-- Fix wrong file permissions in some ROMs
 
 ## Download Tutorial
 https://t.me/ryukinotes/97
