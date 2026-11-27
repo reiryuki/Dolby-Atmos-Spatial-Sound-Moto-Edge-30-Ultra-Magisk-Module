@@ -49,6 +49,7 @@ v4.6 Lunaris UI https://move2link.co/769c5ee
   - Fix master switch bug
   - Each profile has their separate GEQ save
   - Shows connected device
+  - Supports haptic feedback
 
 v4.5 Original UI https://move2link.co/ba03c12
 
