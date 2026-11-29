@@ -45,6 +45,7 @@ v4.6 Lunaris UI https://move2link.co/769c5ee
 
 - Fix sepolicy denials in Android 17
 - LunarisDolby.apk:
+  - Follows audio route change via Android system media player app
   - Fix auto profile switch cannot be turned off
   - Fix master switch bug
   - Each profile has their separate GEQ save
